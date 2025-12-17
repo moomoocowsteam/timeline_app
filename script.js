@@ -199,7 +199,7 @@ Bakushin O guts has <span style="color: #17c571;">groundwork on 1st event</span>
     side: "left",
     range: "FEB 23 - MAR 03",
     title: "Mejiro Ardan",
-    description: `Primarily a pace chaser for medium, she has a unique that activates on the last straight and has race planner. <span style="color: red;">Suffers from glass legs when racing too much</span> which <span style="color: red;">eats 10 extra energy</span> when you race consecutively which isn't great when MANT is coming</span>.
+    description: `Primarily a pace chaser for medium, she has a unique that activates on the last straight and has race planner. 
 <span style="color: #17c571;">Oshi horse</span>.`,
     fills: ["fill-green"],
     image: "images/0223-left-1.png",
