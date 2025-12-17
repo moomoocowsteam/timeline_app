@@ -39,7 +39,7 @@ const events = [
     title: "NY Haru Urara & NY T.M. Opera",
     description: `NY Urara is much better than OG Urara but she is <span style="color: red;">still not very strong</span>, yet the Urara enjoyer shall want to pull this as <span style="color: #17c571;">this will allow more Urara wins overall.</span>
 As for NY TM Opera O, <span style="color: #17c571;">she is one of the most used parents later on and she's a solid horse that can win as well</span>. Her unique gives you 0.25 speed if you activate 7 skills (an easy task later on).`,
-    fills: ["fill-purple", "fill-orange"],
+    fills: ["fill-green", "fill-orange"],
     image: "images/0127-left-1.png",
     iconsLeft: ["icons/late.png"],
     iconsRight: ["icons/pace.png", "icons/late.png"],
