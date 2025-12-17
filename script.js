@@ -11,7 +11,7 @@ const events = [
     side: "left",
     range: "JAN 20 - JAN 29",
     title: "Tamamo Cross",
-    description: `Tamamo Cross is a weird horse that has <span style="color: red;">3 different position skills</span> in her innate kit. Her unique is mainly used for longs in terms of good proc timing so she's really just an end closer/late surger so some skills are kind of wasted. <span style="color: red;">Being specialized is better than being versatile</span>, <span style="color: green;">oshi horse</span>.`,
+    description: `Tamamo Cross is a weird horse that has <span style="color: red;">3 different position skills</span> in her innate kit. Her unique is mainly used for longs in terms of good proc timing so she's really just an end closer/late surger so some skills are kind of wasted. <span style="color: red;">Being specialized is better than being versatile</span>, <span style="color: #17c571;">oshi horse</span>.`,
     fills: ["fill-green"],
     image: "images/0120-left-1.png",
     iconsLeft: ["icons/pace.png", "icons/late.png", "icons/end.png"],
