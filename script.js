@@ -45,7 +45,7 @@ As for NY TM Opera O, <span style="color: #17c571;">she is one of the most used 
     iconsRight: ["icons/pace.png", "icons/late.png"],
     buttonsLeft: ["DIRT"],
     buttonsRight: ["MED", "LONG"],
-    tags: ["LATE", "PACE", "DIRT", "MED", "LONG", "LUXURY", "META"]
+    tags: ["LATE", "PACE", "DIRT", "MED", "LONG", "NICHE", "META"]
   },
   {
     side: "right",
